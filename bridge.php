@@ -1,6 +1,6 @@
 <?php
 // bridge.php
-$BACKEND_URL = "https://prosperldadsocial.site/ambomies/API/index.php";
+$BACKEND_URL = "https://prosperldadsocial.site/ekkimies/API/index.php";
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
